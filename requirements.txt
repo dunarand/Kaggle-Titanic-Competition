@@ -9,4 +9,4 @@ notebook==7.5.4
 jupytext==1.19.1
 jupyter-client==8.8.0
 ipykernel==7.2.0
-pyarrow==23.0.1
+pyarrow==26.0.1
